@@ -1,0 +1,17 @@
+{
+  "name": "venkatesh-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "bun@1.4.0",
+  "scripts": {
+    "dev": "wrangler pages dev src",
+    "deploy": "wrangler pages deploy src",
+    "workers:dev": "wrangler dev",
+    "workers:deploy": "wrangler deploy",
+    "build": "echo Static site - no build step required"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}
